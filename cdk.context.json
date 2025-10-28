@@ -1,0 +1,9 @@
+{
+  "acknowledged-issue-numbers": [
+    34892
+  ],
+  "hosted-zone:account=402270144775:domainName=scortix.com:region=us-east-1": {
+    "Id": "/hostedzone/Z10184183FJ0P5ZDZDYW5",
+    "Name": "scortix.com."
+  }
+}
